@@ -396,3 +396,8 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# PartnerSalesConsoleReports - credenciais e configuração local (NUNCA versionar)
+PartnerSalesConsoleReports/appsettings.json
+PartnerSalesConsoleReports/service-account.json
+PartnerSalesConsoleReports/*.csv
